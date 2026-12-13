@@ -115,7 +115,12 @@ jobs:
           else
             base_sha="$PUSH_BASE_SHA"
             if [ -z "$base_sha" ] || [ "$base_sha" = "0000000000000000000000000000000000000000" ]; then
-              base_sha="$(git rev-parse HEAD^)"
+              if git rev-parse --verify --quiet HEAD^ >/dev/null; then
+                base_sha="$(git rev-parse HEAD^)"
+              else
+                echo "Initial commit: no previous commit to diff against, skipping whitespace check."
+                exit 0
+              fi
             fi
           fi
           git cat-file -e "$base_sha^{commit}"
