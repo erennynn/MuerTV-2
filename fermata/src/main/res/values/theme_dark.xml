@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="AppTheme.Dark">
+
+        <item name="android:colorBackground">#07090D</item>
+
+        <!-- Status bar-->
+        <item name="colorPrimaryDark">#070B24</item>
+
+        <!-- Tool/Nav bars -->
+        <item name="colorPrimary">#070B24</item>
+        <item name="colorOnPrimary">#AAB5C7</item>
+        <item name="android:textColorPrimary">#F2F5FB</item>
+
+        <!-- List/Media items -->
+        <item name="colorSecondary">#0A0E14</item>
+        <item name="colorOnSecondary">#22D3EE</item>
+        <item name="android:textColorSecondary">#AAB5C7</item>
+        <item name="boxStrokeColor">#4222D3EE</item>
+
+        <!-- Active media item -->
+        <item name="alpha">1</item>
+        <item name="colorSecondaryVariant">#192536</item>
+        <item name="android:textColorTertiary">#F2F5FB</item>
+
+        <!-- Popup menu -->
+        <item name="colorSurface">#070B24</item>
+        <item name="colorOnSurface">#AAB5C7</item>
+        <item name="colorPrimarySurface">#0D1333</item>
+        <item name="colorOnPrimarySurface">#22D3EE</item>
+
+        <item name="colorAccent">#22D3EE</item>
+        <item name="rippleColor">#5222D3EE</item>
+
+        <item name="android:textColorHint">#75839A</item>
+
+        <item name="colorControlNormal">#AAB5C7</item>
+        <item name="colorControlActivated">#22D3EE</item>
+
+    </style>
+
+</resources>
