@@ -296,7 +296,7 @@ public class AtvInterface implements Item.ChangeListener {
 			Canvas c = new Canvas(bm);
 
 			if (drawBg) {
-				Drawable bg = ResourcesCompat.getDrawable(res, R.drawable.fermata_bg, theme);
+				Drawable bg = ResourcesCompat.getDrawable(res, R.drawable.muertv_bg, theme);
 				if (bg == null) throw new IOException("Failed to load background drawable " + uri);
 				bg.setBounds(0, 0, size, size);
 				bg.draw(c);
